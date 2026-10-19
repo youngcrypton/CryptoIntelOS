@@ -8,6 +8,8 @@ from src.unified_intelligence.entity_linking import EntityCandidate
 from src.unified_intelligence.profile import SourceIntelligence, UnifiedIntelligenceVerticalSlice
 from src.query_engine import QueryContext, QueryEngine, QueryParser, QueryOptimizer
 
+import utils.transport
+import utils.session
 def _source(kind: str, identifier: str) -> SourceIntelligence:
     identifier_type = {"github": IdentifierType.GITHUB_REPOSITORY_ID, "website": IdentifierType.URL, "wallet": IdentifierType.WALLET_ADDRESS, "project": IdentifierType.EXTERNAL_ID}[kind]
     candidate = EntityCandidate(kind, Entity(entity_type=EntityType.PROJECT, identity=Identity(canonical_name=identifier, identifiers=(Identifier(identifier, identifier_type),))), identifier, (Identifier(identifier, identifier_type),))

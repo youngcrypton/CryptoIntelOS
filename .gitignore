@@ -29,8 +29,6 @@ ENV/
 # Environment Variables
 # ----------------------------------------------------------
 
-.env
-.env.*
 !.env.example
 
 # ----------------------------------------------------------
@@ -140,3 +138,5 @@ playwright/.cache/
 branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
+config.bat
+node_modules
